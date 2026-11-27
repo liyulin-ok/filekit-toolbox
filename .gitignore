@@ -1,0 +1,12 @@
+# 安装包和二进制品不提交到公开仓库
+*.exe
+*.zip
+*.msi
+dist/
+build/
+
+# 本地杂项
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
