@@ -8,7 +8,7 @@
 
 ![主界面](screenshots/main.png)
 
-> 📖 详细操作步骤见 [使用说明.txt](使用说明.txt)（每个功能怎么点、怎么填都写清楚了）
+> 📖 详细操作步骤见 [manual-zh.txt](manual-zh.txt)（每个功能怎么点、怎么填都写清楚了）
 
 ---
 
